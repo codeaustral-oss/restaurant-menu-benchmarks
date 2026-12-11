@@ -1,0 +1,74 @@
+{
+  "source": "MenuCrafters (CodeAustral LLC)",
+  "canonical": "https://menucrafters.com/guides/how-to-price-menu-items",
+  "updated": "2026-12-10",
+  "food_cost_benchmarks_pct": [
+    {
+      "category": "Coffee, tea & fountain drinks",
+      "target_min_pct": 10,
+      "target_max_pct": 18
+    },
+    {
+      "category": "Pasta, pizza & bakery",
+      "target_min_pct": 18,
+      "target_max_pct": 25
+    },
+    {
+      "category": "Appetizers & shareables",
+      "target_min_pct": 20,
+      "target_max_pct": 26
+    },
+    {
+      "category": "Salads & bowls",
+      "target_min_pct": 22,
+      "target_max_pct": 28
+    },
+    {
+      "category": "Burgers & sandwiches",
+      "target_min_pct": 25,
+      "target_max_pct": 32
+    },
+    {
+      "category": "Poultry & pork entrees",
+      "target_min_pct": 26,
+      "target_max_pct": 33
+    },
+    {
+      "category": "Seafood & steak entrees",
+      "target_min_pct": 32,
+      "target_max_pct": 40
+    },
+    {
+      "category": "Overall blended restaurant food cost",
+      "target_min_pct": 28,
+      "target_max_pct": 35
+    }
+  ],
+  "us_major_allergens_faster_act": [
+    "Milk",
+    "Eggs",
+    "Fish",
+    "Crustacean shellfish",
+    "Tree nuts",
+    "Peanuts",
+    "Wheat",
+    "Soybeans",
+    "Sesame"
+  ],
+  "eu_14_allergens": [
+    "Celery",
+    "Cereals containing gluten",
+    "Crustaceans",
+    "Eggs",
+    "Fish",
+    "Lupin",
+    "Milk",
+    "Molluscs",
+    "Mustard",
+    "Peanuts",
+    "Sesame",
+    "Soybeans",
+    "Sulphur dioxide and sulphites",
+    "Tree nuts"
+  ]
+}

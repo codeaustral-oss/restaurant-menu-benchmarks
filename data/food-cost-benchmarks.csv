@@ -1,0 +1,9 @@
+category,target_food_cost_min_pct,target_food_cost_max_pct
+"Coffee, tea & fountain drinks",10,18
+"Pasta, pizza & bakery",18,25
+"Appetizers & shareables",20,26
+"Salads & bowls",22,28
+"Burgers & sandwiches",25,32
+"Poultry & pork entrees",26,33
+"Seafood & steak entrees",32,40
+"Overall blended restaurant food cost",28,35
